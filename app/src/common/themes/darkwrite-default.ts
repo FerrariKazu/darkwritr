@@ -1,0 +1,53 @@
+import { Theme } from "../theme";
+
+/**
+ * Darkwrite Default Theme
+ * A dark theme with high contrast for comfortable long-term reading
+ */
+export const DarkwriteDefault: Theme = {
+  /** Unique identifier for the theme */
+  id: "darkwrite-default",
+  /** Human-readable name for the theme */
+  name: "Darkwrite Default",
+  /** Color mode (light or dark) */
+  mode: "dark",
+  /** Color definitions using CSS variables */
+  colors: {
+    "--foreground": "hsl(0 0% 100%)",
+    "--background": "hsl(0 0% 5%)",
+    "--view-1": "hsl(0 0% 6%)",
+    "--view-2": "hsl(0 0% 11%)",
+    "--card": "hsl(0 0% 13%)",
+    "--card-foreground": "hsl(0 0% 94%)",
+    "--popover": "hsl(0 0% 9%)",
+    "--popover-foreground": "hsl(0 0% 94%)",
+    "--secondary": "hsl(0 0% 20%)",
+    "--secondary-foreground": "hsl(0 0% 100%)",
+    "--muted": "hsl(0 0% 17%)",
+    "--muted-foreground": "hsl(0 0% 89%)",
+    "--destructive": "hsl(0 51% 55%)",
+    "--destructive-foreground": "hsl(210 40% 98%)",
+    "--disabled": "hsl(0 0% 22%)",
+    "--border": "hsl(0 0% 14%)",
+    "--ring": "hsl(212.7 26.8% 50%)",
+    "--star": "hsl(50 97% 63%)",
+    "--editor-text-red": "hsl(1 100% 66%)",
+    "--editor-text-orange": "hsl(26 97% 61%)",
+    "--editor-text-yellow": "hsl(54 100% 66%)",
+    "--editor-text-green": "hsl(119 100% 66%)",
+    "--editor-text-cyan": "hsl(166 100% 66%)",
+    "--editor-text-blue": "hsl(202 97% 61%)",
+    "--editor-text-indigo": "hsl(251 100% 60%)",
+    "--editor-text-purple": "hsl(280 100% 60%)",
+    "--editor-text-pink": "hsl(305 100% 60%)",
+    "--editor-highlight-red": "hsl(1 100% 66% / 0.4)",
+    "--editor-highlight-orange": "hsl(26 97% 61% / 0.4)",
+    "--editor-highlight-yellow": "hsl(54 100% 66% / 0.4)",
+    "--editor-highlight-green": "hsl(119 100% 66% / 0.4)",
+    "--editor-highlight-cyan": "hsl(166 100% 66% / 0.4)",
+    "--editor-highlight-blue": "hsl(202 97% 61% / 0.4)",
+    "--editor-highlight-indigo": "hsl(251 100% 60% / 0.4)",
+    "--editor-highlight-purple": "hsl(280 100% 60% / 0.4)",
+    "--editor-highlight-pink": "hsl(305 100% 60% / 0.4)",
+  },
+};

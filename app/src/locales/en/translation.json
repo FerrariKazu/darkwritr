@@ -1,0 +1,205 @@
+{
+  "sidebar": {
+    "button": {
+      "newPage": "New Page",
+      "home": "Home",
+      "settings": "Settings",
+      "trash": "Trash",
+      "hideSidebar": "Hide sidebar",
+      "search": "Search",
+      "menu": "Menu"
+    },
+    "workspace": {
+      "offline": "On your device",
+      "cloud": "In the cloud",
+      "newWorkspace": "Create new workspace",
+      "offlineHeading": "Workspaces on your device",
+      "cloudHeading": "Workspaces in the cloud"
+    },
+    "title": {
+      "favorites": "Favorites",
+      "allNotes": "All notes"
+    },
+    "trash": {
+      "title": "Trash",
+      "restore": "Restore",
+      "delete": "Delete permanently",
+      "search": "Search in trash"
+    },
+    "notes": {
+      "contextmenu": {
+        "addFavorite": "Add to favorites",
+        "removeFavorite": "Remove from favorites",
+        "newSubpage": "New subpage",
+        "moveTo": "Move to",
+        "duplicate": "Duplicate",
+        "export": "Export",
+        "trash": "Move to trash",
+        "lastModified": "Last edited:"
+      },
+      "noPages": "No pages."
+    }
+  },
+  "home": {
+    "welcome": "Welcome back",
+    "recents": "Recent notes",
+    "noPages": "You don't have any pages yet.",
+    "createPage": "Create a page"
+  },
+  "settings": {
+    "workspace": {
+      "title": "Workspace",
+      "exportAllText": "Export all notes as HTML",
+      "exportAllButton": "Export all notes",
+      "backupAndRestoreText": "Backup and restore data",
+      "backupButton": "Backup",
+      "restoreButton": "Restore",
+      "exporting": "Exporting...",
+      "restoreDialog": {
+        "title": "Restore backup",
+        "description": "You can restore a backup of your application data. ",
+        "warningText": "When you restore your data, your current data will be replaced with the contents of your backup. They will NOT be merged.",
+        "chooseFile": "Choose file",
+        "cancel": "Cancel",
+        "restore": "Restore"
+      },
+      "languageText": "Language",
+      "startupBehaviourText": "Startup behaviour",
+      "startupBehaviour": {
+        "openHome": "Always open home page",
+        "openLastPage": "Continue where I left off",
+        "openSpecificPage": "Open a specific page"
+      },
+      "alwaysShowWordCount": "Always show word count",
+      "codeBlockIndentSize": "Indent size in code blocks",
+      "codeBlockIndentSizeDescription": "Number of spaces to be inserted when you hit the tab key."
+    },
+    "appearance": {
+      "title": "Appearance",
+      "colorThemeText": "Color theme",
+      "importTooltip": "Import theme",
+      "accentColorText": "Accent color",
+      "useSystemWindowFrame": "Use system window frame (requires restart)",
+      "useSystemAccentColor": "Use system accent color (only Windows or macOS)",
+      "useSystemAccentColorDescription": "This option may not work correctly when using automatic accent color on Windows."
+    },
+    "fonts": {
+      "title": "Fonts",
+      "uiText": "User interface font",
+      "sansText": "Sans font:",
+      "serifText": "Serif font:",
+      "monoText": "Monospaced font:",
+      "applyButton": "Apply",
+      "systemDefault": "System default"
+    },
+    "experimental": {
+      "title": "Experimental features",
+      "enableCustomTitlebarOnMac": "Enable custom titlebar on macOS (requires restart)"
+    },
+    "about": {
+      "sourceCode": "Source code",
+      "reportBugs": "Report bugs",
+      "checkUpdates": "Check for updates",
+      "checkUpdatesPending": "Checking for updates..."
+    },
+    "privacy": {
+      "autoUpdateCheckLabel": "Check for updates on startup"
+    }
+  },
+  "editor": {
+    "menu": {
+      "checkSpelling": "Check spelling",
+      "export": "Export",
+      "import": "Import",
+      "duplicate": "Duplicate",
+      "wordCount": "{{count}} words",
+      "undo": "Undo",
+      "redo": "Redo",
+      "imageWarning": "We cannot include images for now.",
+      "jsonExport": "Darkwrite document (JSON)",
+      "htmlExport": "HTML (plain)"
+    },
+    "contextmenu": {
+      "copy": "Copy",
+      "cut": "Cut",
+      "paste": "Paste",
+      "delete": "Delete"
+    },
+    "slashCommand": {
+      "text": "Text",
+      "textDescription": "Express it in plain text.",
+      "toDoList": "To-do list",
+      "toDoListDescription": "Track tasks with a simple list.",
+      "heading1": "Heading 1",
+      "heading1Description": "A large heading for sections.",
+      "heading2": "Heading 2",
+      "heading2Description": "A smaller heading for sub-sections.",
+      "heading3": "Heading 3",
+      "heading3Description": "A smaller heading for sub-sections.",
+      "heading4": "Heading 4",
+      "heading4Description": "A smaller heading for sub-sections.",
+      "bulletList": "Bullet list",
+      "bulletListDescription": "List things away without order.",
+      "numberedList": "Numbered list",
+      "numberedListDescription": "List things away in an organized way.",
+      "quote": "Quote",
+      "quoteDescription": "Capture a quote.",
+      "code": "Code",
+      "codeDescription": "Capture a code snippet inside your note.",
+      "divider": "Divider",
+      "dividerDescription": "Divide your note horizontally.",
+      "linkToPage": "Link to page",
+      "linkToPageDescription": "Add a clickable link to another note of yours.",
+      "image": "Image",
+      "imageDescription": "Embed an image."
+    },
+    "bubble": {
+      "h1": "Heading 1",
+      "h2": "Heading 2",
+      "h3": "Heading 3",
+      "h4": "Heading 4",
+      "removeLink": "Remove link",
+      "saveLink": "Save link",
+      "bulletList": "Bullet list",
+      "numberedList": "Numbered list",
+      "toDoList": "To-do list"
+    },
+    "customizations": {
+      "sansText": "Sans",
+      "serifText": "Serif",
+      "monoText": "Mono",
+      "customText": "Custom",
+      "backgroundColorText": "Background color",
+      "foregroundColorText": "Default text color",
+      "customFontNamePlaceholer": "Custom font name",
+      "widePage": "Fill width"
+    },
+    "blocks": {
+      "linkToPage": {
+        "placeholder": "Select a note"
+      }
+    },
+    "cover": {
+      "changeCover": "Change cover",
+      "removeCover": "Remove cover",
+      "addIcon": "Add icon",
+      "removeIcon": "Remove icon",
+      "addCover": "Add cover"
+    }
+  },
+  "search": {
+    "placeholder": "Search your notes",
+    "chooserPlaceholder": "Choose a note",
+    "noResult": "No results"
+  },
+  "toast": {
+    "update": {
+      "description": "Update available: {{version}}",
+      "releasePageButton": "Show release",
+      "upToDate": "Darkwrite is up to date."
+    }
+  },
+  "titlebar": {
+    "noPagesAbove": "No pages above."
+  }
+}

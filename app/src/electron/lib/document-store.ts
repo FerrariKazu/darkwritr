@@ -1,0 +1,49 @@
+import { exists } from "fs-extra";
+import { readFile, writeFile, rm } from "fs/promises";
+import path from "node:path";
+import * as fslib from "@main/lib/fs";
+
+export interface IDocumentStore {
+  create: (id: string) => Promise<void>;
+  write: (id: string, content: string) => Promise<void>;
+  read: (id: string) => Promise<string>;
+  exists: (id: string) => Promise<boolean>;
+  ls: () => Promise<string[]>;
+  delete: (id: string)=>Promise<void>;
+}
+
+/** Make a directory act as a JSON document store.
+ *  All documents will follow <id>.json file name convention.
+ */
+export class DocumentFileStore implements IDocumentStore {
+  /** @param directory Directory to store documents in */
+  constructor(private directory: string) {}
+
+  private getPath(id: string) {
+    return path.join(this.directory, `${id}.json`);
+  }
+
+  async create(id: string) {
+    await writeFile(this.getPath(id), "{}");
+  }
+
+  async write(id: string, content: string) {
+    await writeFile(this.getPath(id), content);
+  }
+
+  async read(id: string) {
+    return await readFile(this.getPath(id), "utf-8");
+  }
+
+  async exists(id: string) {
+    return await exists(this.getPath(id));
+  }
+
+  async ls() {
+    return fslib.ls(this.directory);
+  }
+
+  async delete(id: string) {
+    rm(this.getPath(id));
+  }
+}

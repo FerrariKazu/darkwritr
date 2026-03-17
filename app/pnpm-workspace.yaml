@@ -1,0 +1,7 @@
+onlyBuiltDependencies:
+  - '@swc/core'
+  - '@tailwindcss/oxide'
+  - better-sqlite3
+  - electron
+  - esbuild
+  - font-manager
