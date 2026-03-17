@@ -1,101 +1,85 @@
-<p align="center">
-    <img src="res/cover.png"/>
-    <!-- Removed GitHub badges -->
-</p>
-<strong>
-<p align="center">
-    <a href="https://twitter.com/codingwithburak">Follow on Twitter</a> -
-    <!-- Removed GitHub links -->
-    <a href="#">Download Darkwrite</a> -
-    <a href="#">Report bugs</a>
-</p>
-</strong>
-
-# [Roadmap discussion thread](#)
-
-# 📓*Take notes the way you want.*
-
-✒️ Darkwrite lets you take notes without getting in your way.
-
-**Head over to the releases page to get started.**
-
-<!-- Removed repository reference -->
-
-## 🖊️ Just start typing.
-
-🖋️ Unleash the power of a rich editor which supports formatting, headings, todo lists, numbered lists, links, images and much more.
+# 📓 Darkwritr
 
 <p align="center">
-<img src="res/Editor.png">
+  <img src="res/cover.png" alt="Darkwritr Cover" width="800">
 </p>
 
-## 🖌️ Make it yours.
+### *Take notes the way you want.*
 
-🎨 Choose from the selection of included themes - or create your own. Say goodbye to boring light and dark themes.
+**Darkwritr** is a privacy-first, offline-ready, distraction-free markdown note-taking environment designed for deep work and immersive writing. It combines the power of a rich text editor with local AI assistance and deep writing analytics—all while ensuring your data never leaves your device.
 
-✒️ Pick the fonts you like. You can change the default styles for your notes or choose a font you like only for one specific note. You can also change the user interface font and everything else will follow suit.
+---
 
-🖼️ Add cover images to your notes.
+## ✨ Key Features
 
+### 🖋️ Just Start Typing
+Unleash the power of a rich editor built on **TipTap**, supporting advanced formatting, headings, task lists, links, images, and more.
+
+### 🖌️ Make It Yours
+Choose from custom themes or create your own. Change default styles, pick your favorite fonts, and add cover images to your notes.
+
+### 🔒 Open & Private
+Your source code is yours. Darkwritr does not collect any data. All notes are stored locally in a high-performance SQLite database via TypeORM.
+
+### 🤖 Local AI Writing Assistant
+Privacy-focused writing assistance powered by **ONNX Runtime**:
+*   **Grammar Checking**: Instant suggestions.
+*   **Paraphrasing**: Rewrite for clarity and flow.
+*   **Summarization**: Concise content overviews.
+*   **Expansion**: Turn brief ideas into detailed text.
+
+### 🎯 Immersive Writing Suite
+*   **Focus Mode**: Clear the UI for deep concentration.
+*   **Typewriter Mode**: Vertically centered cursor for natural flow.
+*   **Pomodoro Timer**: Integrated work/break cycles.
+
+### 📊 Real-Time Analytics
+Monitor your writing with a non-intrusive HUD:
+*   **Readability Scores**: Flesch-Kincaid & Reading Ease.
+*   **Live Metrics**: Word count, character count, and reading time estimation.
+*   **Progress Tracking**: Daily/Weekly word count visualization.
+
+---
+
+## 🛠️ Tech Stack
+
+*   **Runtime**: [Electron](https://www.electronjs.org/)
+*   **Frontend**: React 19, Vite, TypeScript
+*   **Editor**: TipTap (ProseMirror)
+*   **Styling**: Tailwind CSS 4, Radix UI, Lucide React
+*   **Database**: Better-SQLite3, TypeORM
+*   **State**: Zustand
+*   **AI**: ONNX Runtime (Offline-first)
+
+---
+
+## 🚀 Future Vision: Mind-Thought Topology
+
+Darkwritr is evolving. Future releases will integrate a **Qwen3.5 9b Opus Distilled** model featuring a **Mind-Thought Topology**. This will track your notes in real-time, expanding them through deep-reasoning LLMs to provide proactive context and structural suggestions without breaking your flow.
+
+---
+
+## 👨‍💻 Development
+
+### Setup
+```bash
+# Install dependencies
+pnpm install
+
+# Build the application
+pnpm build
+```
+
+### Running in Dev Mode
+```bash
+# Unified start for all components
+pnpm start
+```
+
+## 📜 License
+Darkwritr is free and open source, licensed under the **GNU Affero General Public License, version 3**.
+
+---
 <p align="center">
-<img src="res/Customization.png">
+  Built with ❤️ by <a href="https://github.com/FerrariKazu">FerrariKazu</a>
 </p>
-
-## 🔒 Open and private.
-
-👨‍💻 Darkwrite's source code is available with the application. It does not collect **any of your data.** All your notes are stored locally on your device.
-
-🤖 Darkwrite doesn't need an AI bot to function.
-
-📦 You are never locked in. Export all your notes as HTML files, and you can use them anywhere else. Need to backup your data? No problem. Get an archive with just one click and restore them later if you need it.
-
-<p align="center">
-<img src="res/Backup.png">
-</p>
-
-## 🖥️ Work offline.
-
-Everything stays on device. With Darkwrite you never depend on a server. An outage will never leave you without your notes.
-
-## Docs
-
-- [Building Darkwrite](docs/BUILDING.md)
-- [Development docs](docs/DEVELOPMENT.md)
-
-For everything else, see [the docs folder](docs)
-
-## License
-
-Darkwrite is free and open source, licensed under GNU Affero General Public License, version 3 or any later version at your option.  
-Licenses for 3rd party packages used to make Darkwrite possible can be found [here.](#)
-
-## Development (Live Reload)
-
-- Unified start: run `pnpm start` inside `app/` to launch all components.
-- Components started:
-  - Frontend: Vite dev server with HMR at `http://localhost:5173`.
-  - Backend: Devtools HTTP server on `tcp:1200`, auto-restarts on changes in `src/electron/**`.
-  - Electron: main process reload via `electron-reload` watching `dist-electron/` and `src/electron/`.
-- Individual debug:
-  - `pnpm dev:frontend` — start only the frontend dev server.
-  - `pnpm dev:backend` — start only the backend devtools server.
-  - `pnpm dev:electron` — start only the Electron app, waiting for required ports.
-- Environment variables:
-  - `ELECTRON_RENDERER_URL` controls renderer dev URL (default `http://localhost:5173`).
-  - `DEVTOOLS_PORT` controls backend devtools server port (default `1200`).
-- Startup sequencing:
-  - Electron waits on `tcp:5173` and `tcp:1200` using `wait-on` to ensure proper ordering.
-
-### Troubleshooting
-
-- If install fails due to `electron-reload` version, update to `2.0.0-alpha.1` and run `pnpm install`.
-- If ports are busy, kill existing processes or change `DEVTOOLS_PORT`.
-- Frontend HMR not updating:
-  - Ensure Vite is running and the browser points to `http://localhost:5173`.
-  - Clear cache or restart the dev server.
-- Electron not reloading:
-  - Check dev console logs in main process; ensure `is.dev` is true.
-  - Verify file changes are under `src/electron/` or `dist-electron/`.
-- Backend server restarts too quickly:
-  - Adjust file watchers or reduce noisy writes; `ts-node-dev` uses `--respawn` and `--transpile-only`.
-- Increase startup wait time by editing `dev:electron` and adjusting the `-t` timeout.
